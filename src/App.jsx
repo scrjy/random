@@ -180,6 +180,11 @@ export default function App() {
             <input
               className="nameInput"
               value={c.name}
+              lang="ko"
+              inputMode="text"
+              autoCapitalize="off"
+              autoCorrect="off"
+              spellCheck={false}
               onChange={(e) =>
                 handleChangeCondition(c.id, 'name', e.target.value)
               }
