@@ -1,0 +1,147 @@
+.container {
+  max-width: 820px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 10px 0;
+}
+
+label {
+  width: 130px;
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.nameInput {
+  width: 150px;
+}
+
+.idsInput {
+  flex: 1;
+}
+
+.idsInput.bad {
+  border-color: #d32f2f;
+  outline: 2px solid rgba(211, 47, 47, 0.15);
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin: 12px 0;
+}
+
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #222;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn.ghost {
+  background: #fff;
+  color: #222;
+}
+
+.btn.danger {
+  background: #b00020;
+  border-color: #b00020;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 10px;
+  color: #333;
+}
+
+.error {
+  color: #b00020;
+  margin-top: 8px;
+  font-weight: 700;
+}
+
+.errorBox {
+  border-color: #b00020;
+}
+
+.muted {
+  color: #666;
+  font-size: 14px;
+}
+
+.hint {
+  margin-top: 8px;
+  color: #444;
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.result {
+  font-size: 18px;
+  font-weight: 800;
+  margin-top: 10px;
+}
+
+/* (우선확정 포함...) 빨간 강조 */
+.warning {
+  color: #d32f2f;
+  font-weight: 800;
+}
+
+/* 🎯 당첨 번호 핵심 강조 */
+.highlight {
+  margin-top: 14px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.pickedNumbers {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.subBox {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px dashed #ccc;
+}
+.idsInput {
+  flex: 1;
+}
